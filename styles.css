@@ -1,0 +1,63 @@
+/* Basic Reset */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+/* Minimal styling so cards are readable before learners customize */
+
+.card {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    padding: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Button and image will be enhanced later */
+
+.card-img {
+    width: auto;
+    height: 200px;
+    margin-bottom: 12px;
+    border-radius: 8px; /* Rounds the corners of the image for softer edges */
+    object-fit: cover; /* Ensures the image fills its box without stretching */
+}
+
+.card-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+    background-color: #eee;
+    color: #333;
+    border: none;
+    cursor: pointer;
+    background-color: #3498db;
+    color: white;
+    border-radius: 12px;
+}
+
+/* No layout styles yet — learners will add Flexbox */
+
+.card-container {
+
+    /* To be styled in Step 1 */
+
+}
