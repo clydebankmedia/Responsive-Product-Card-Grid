@@ -38,8 +38,10 @@ h1 {
     width: auto;
     height: 200px;
     margin-bottom: 12px;
-    border-radius: 8px; /* Rounds the corners of the image for softer edges */
-    object-fit: cover; /* Ensures the image fills its box without stretching */
+    border-radius: 8px;
+    /* Rounds the corners of the image for softer edges */
+    object-fit: cover;
+    /* Ensures the image fills its box without stretching */
 }
 
 .card-btn {
